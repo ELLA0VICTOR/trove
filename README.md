@@ -6,6 +6,21 @@
 
 <p align="center"><strong>Grow your own way.</strong></p>
 
+## Judge access — no signup needed
+
+Open **[Trove](https://trove-x.vercel.app/)**, choose **Sign in**, and enter either account:
+
+| Account | Username | Password |
+| --- | --- | --- |
+| Parent / guardian | `trove_judge_parent` | `TroveParent2026!` |
+| Learner | `trove_judge_learner` | `TroveLearner2026!` |
+
+Both accounts belong to the same demo family. Use separate browser profiles or a normal window and a private window to try both roles together. No signup or email verification is required.
+
+These are shared public demo accounts; please keep their usernames and passwords unchanged and use sample information. Explore markets, lessons, and each role's dashboard immediately. Activating the practice portfolio and signing practice trades still requires separate parent and learner Sui wallets on Mainnet; the credentials do not include wallets.
+
+For a local installation, run `npm run seed:judges -- --local` once. Maintainers can provision the configured hosted database with `npm run seed:judges`; rerunning it preserves existing demo activity and credentials.
+
 <p align="center">
   A family investing simulator that remembers how you learn.<br />
   Explore real markets, practise inside guardian-set limits, and turn each decision into understanding.

@@ -30,6 +30,7 @@
     "sui:upgrade": "node --env-file-if-exists=.env.local --import tsx scripts/sui-upgrade.ts",
     "eval:learning": "node --env-file-if-exists=.env.local --import tsx scripts/evaluate-learning.ts",
     "dev:api": "node --env-file-if-exists=.env.local --import tsx --watch server/index.ts",
+    "seed:judges": "node --env-file-if-exists=.env.local --import tsx scripts/seed-judges.ts",
     "build": "tsc -b && vite build",
     "test": "tsx --test tests/*.test.ts",
     "test:browser": "playwright test",
