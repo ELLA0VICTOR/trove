@@ -4,7 +4,35 @@
 
 <h1 align="center">Trove</h1>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-24%2B-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E&labelColor=20232A" alt="Node.js 24+" />
+  <img src="https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=20232A" alt="TypeScript 6" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=20232A" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=646CFF&labelColor=20232A" alt="Vite 8" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=20232A" alt="Tailwind CSS 4" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Sui-Mainnet-4DA2FF?style=for-the-badge&logo=sui&logoColor=4DA2FF&labelColor=20232A" alt="Sui Mainnet" />
+  <img src="https://img.shields.io/badge/Tatum-gRPC-13794D?style=for-the-badge&labelColor=20232A" alt="Tatum gRPC" />
+  <img src="https://img.shields.io/badge/Walrus-Memory-76E0C2?style=for-the-badge&labelColor=20232A" alt="Walrus Memory" />
+  <img src="https://img.shields.io/badge/OpenAI-Responses_API-10A37F?style=for-the-badge&labelColor=20232A" alt="OpenAI Responses API" />
+  <img src="https://img.shields.io/badge/License-MIT-18764B?style=for-the-badge&labelColor=20232A" alt="MIT license" />
+</p>
+
 <p align="center"><strong>Grow your own way.</strong></p>
+
+<p align="center">
+  A family investing simulator that remembers how you learn.<br />
+  Explore real markets, practise inside guardian-set limits, and turn each decision into understanding.
+</p>
+
+<p align="center">
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#how-trove-works">How it works</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="docs/VERCEL-DEPLOY.md">Deployment</a> ·
+  <a href="#license">License</a>
+</p>
 
 ## Judge access — no signup needed
 
@@ -20,34 +48,6 @@ Both accounts belong to the same demo family. Use separate browser profiles or a
 These are shared public demo accounts; please keep their usernames and passwords unchanged and use sample information. Explore markets, lessons, and each role's dashboard immediately. Activating the practice portfolio and signing practice trades still requires separate parent and learner Sui wallets on Mainnet; the credentials do not include wallets.
 
 For a local installation, run `npm run seed:judges -- --local` once. Maintainers can provision the configured hosted database with `npm run seed:judges`; rerunning it preserves existing demo activity and credentials.
-
-<p align="center">
-  A family investing simulator that remembers how you learn.<br />
-  Explore real markets, practise inside guardian-set limits, and turn each decision into understanding.
-</p>
-
-<p align="center">
-  <a href="#getting-started">Getting started</a> ·
-  <a href="#how-trove-works">How it works</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="docs/VERCEL-DEPLOY.md">Deployment</a> ·
-  <a href="#license">License</a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-24%2B-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E&labelColor=20232A" alt="Node.js 24+" />
-  <img src="https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=20232A" alt="TypeScript 6" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=20232A" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=646CFF&labelColor=20232A" alt="Vite 8" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=20232A" alt="Tailwind CSS 4" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Sui-Mainnet-4DA2FF?style=for-the-badge&logo=sui&logoColor=4DA2FF&labelColor=20232A" alt="Sui Mainnet" />
-  <img src="https://img.shields.io/badge/Tatum-gRPC-13794D?style=for-the-badge&labelColor=20232A" alt="Tatum gRPC" />
-  <img src="https://img.shields.io/badge/Walrus-Memory-76E0C2?style=for-the-badge&labelColor=20232A" alt="Walrus Memory" />
-  <img src="https://img.shields.io/badge/OpenAI-Responses_API-10A37F?style=for-the-badge&labelColor=20232A" alt="OpenAI Responses API" />
-  <img src="https://img.shields.io/badge/License-MIT-18764B?style=for-the-badge&labelColor=20232A" alt="MIT license" />
-</p>
 
 ---
 
