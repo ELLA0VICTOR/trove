@@ -202,8 +202,9 @@ export function money(value: string | bigint, decimals = 2): string {
   }).format(Number(value) / Number(USD_SCALE));
 }
 export function shares(value: string | bigint): string {
-  return (Number(value) / Number(SHARE_SCALE)).toLocaleString("en-US", {
-    maximumFractionDigits: 5,
+  const amount = Number(value) / Number(SHARE_SCALE);
+  return amount.toLocaleString("en-US", {
+    maximumFractionDigits: amount !== 0 && Math.abs(amount) < 0.00001 ? 8 : 5,
   });
 }
 export function buy(budget: bigint, price: bigint) {
