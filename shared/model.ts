@@ -294,6 +294,7 @@ export function replay(
     throw new Error(
       "Allocations must be whole percentages adding up to no more than 100%.",
     );
+  if (capital < 0) throw new Error("Starting capital cannot be negative.");
   let cash = BigInt(capital) * USD_SCALE;
   const holdings: Holding[] = [];
   for (const [symbol, weight] of entries) {
