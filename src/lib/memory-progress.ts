@@ -45,7 +45,7 @@ export function applyMemoryProgress(
     )
       return memory;
     if (memory.blobId && job.status !== "confirmed") return memory;
-    const blobId = job.status === "confirmed" ? job.blobId : undefined;
+    const blobId = job.status === "confirmed" ? (job.blobId ?? memory.blobId) : undefined;
     if (job.status === memory.syncStatus && blobId === memory.blobId)
       return memory;
     changed = true;
