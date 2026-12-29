@@ -230,7 +230,7 @@ export function localGuide(
       sources: [corrections[0].id],
       text: `I’ve kept your correction: “${corrections[0].text}” Your original decision stays as a dated record, while this correction shapes how we revisit it. ${question.toLowerCase().includes("risk") ? "To explore your current risk, compare what the companies actually do, rather than only counting their names." : "Would you like to apply what you learned to a different group of companies?"}`,
     };
-  if (/sell|fall|drop|loss/i.test(question))
+  if (/sell|fall|drop|\bloss\b/i.test(question))
     return {
       mode: "local",
       concept: "horizon",
