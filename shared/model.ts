@@ -219,7 +219,9 @@ export function buy(budget: bigint, price: bigint) {
 export function sell(units: bigint, price: bigint) {
   if (units <= 0n || price <= 0n)
     throw new InputError("Choose a positive quantity to sell.");
-  return { units, amount: (units * price) / SHARE_SCALE };
+  const amount = (units * price) / SHARE_SCALE;
+  if (amount === 0n) throw new InputError("That sale is too small to return any proceeds.");
+  return { units, amount };
 }
 export function valueOf(holding: Holding, price: string): bigint {
   return (BigInt(holding.units) * BigInt(price)) / SHARE_SCALE;
