@@ -246,6 +246,7 @@ export function portfolioSeries(
   cash: string,
   instruments: Instrument[],
 ) {
+  if (!instruments.length) return [];
   return instruments[0].prices.map((point, index) => ({
     date: point.date,
     value:
